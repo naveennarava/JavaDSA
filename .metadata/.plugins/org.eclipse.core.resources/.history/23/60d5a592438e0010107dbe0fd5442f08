@@ -1,0 +1,28 @@
+package com.list;
+
+import javax.xml.crypto.Data;
+
+public class CustomLinkedList {
+	
+	Node head;
+	class Node{
+		
+		Object data;
+		Node next;
+		public Node(Object data) {
+			
+			this.data = data;
+		}
+		
+	}
+	
+	public void add(Object o) {
+		Node n = new Node(o);
+	}
+
+	@Override
+	public String toString() {
+		return String.valueOf(data);
+	}
+
+}

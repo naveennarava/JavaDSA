@@ -1,0 +1,39 @@
+package com.list;
+
+public class CustomLinkedList {
+	
+	Node head;
+	class Node{
+		
+		Object data;
+		Node next;
+		public Node(Object data) {
+			
+			this.data = data;
+		}
+		
+	}
+	
+	public void add(Object o) {
+		Node n = new Node(o);
+		if(head==null) {
+	      head=n;
+
+		}
+		else {
+			Node temp;
+			temp=head;
+			if(temp.next==null) {
+				temp.next=n;
+			}
+			
+		}
+		
+	}
+
+	@Override
+	public String toString() {
+		return String.valueOf(data);
+	}
+
+}

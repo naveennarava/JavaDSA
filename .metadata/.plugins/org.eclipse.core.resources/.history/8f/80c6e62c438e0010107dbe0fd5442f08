@@ -1,0 +1,10 @@
+package com.list;
+
+public class Test {
+	public static void main(String[] args) {
+		CustomLinkedList c = new CustomLinkedList();
+		c.add(10);
+		c.add(20);
+	}
+
+}
